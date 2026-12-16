@@ -1,0 +1,14 @@
+{
+  "name": "furips-backend",
+  "version": "1.0.0",
+  "description": "Backend del FURIPS Automático: proxy seguro hacia la IA para extraer datos de formularios de remisión. Sin dependencias externas.",
+  "main": "src/server.js",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": { "node": ">=20.12" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  }
+}

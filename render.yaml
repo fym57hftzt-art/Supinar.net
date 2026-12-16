@@ -1,0 +1,25 @@
+# Despliegue del backend en Render (Blueprint). Frontend: GitHub Pages (ver README).
+services:
+  - type: web
+    name: furips-backend
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: TRUST_PROXY
+        value: "1"
+      - key: SERVE_FRONTEND
+        value: "false"
+      - key: ANTHROPIC_API_KEY
+        sync: false          # se pide al crear el servicio
+      - key: APP_ACCESS_TOKEN
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false          # https://TU-USUARIO.github.io
