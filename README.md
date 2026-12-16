@@ -1,1 +1,0 @@
-# Supinar.net
